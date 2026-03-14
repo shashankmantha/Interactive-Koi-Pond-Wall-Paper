@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://br206phvpx3el"]
+
+[ext_resource type="Script" uid="uid://c7r1351vpebhs" path="res://scripts/pond.gd" id="1_4uvmm"]
+[ext_resource type="Shader" uid="uid://d28en6qmp0gks" path="res://scenes/pond.gdshader" id="2_go7bl"]
+[ext_resource type="Texture2D" uid="uid://f1it3qis6lb7" path="res://assets/water.png" id="2_hvmvx"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yjqe1"]
+shader = ExtResource("2_go7bl")
+shader_parameter/wave_strength = 0.006
+shader_parameter/wave_scale = 2.0
+shader_parameter/wave_speed = 0.025
+shader_parameter/ripple_strength = 0.007
+shader_parameter/ripple_scale = 8.0
+shader_parameter/ripple_speed = 0.4
+
+[node name="Pond" type="Node2D"]
+script = ExtResource("1_4uvmm")
+
+[node name="background" type="Sprite2D" parent="."]
+texture_repeat = 2
+material = SubResource("ShaderMaterial_yjqe1")
+texture = ExtResource("2_hvmvx")
+
+[node name="lilypadCont" type="Node2D" parent="."]
+
+[node name="koiCont" type="Node2D" parent="."]
+
+[node name="smolfishCont" type="Node2D" parent="."]
+
+[node name="pelletCont" type="Node2D" parent="."]

@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://d4fyc0psm5m0p"]
+
+[ext_resource type="Script" uid="uid://jleq3vb2lwqp" path="res://scripts/smallfish.gd" id="1_re5h0"]
+[ext_resource type="Texture2D" uid="uid://d02xw4qw6prnc" path="res://assets/smolfishSprite.png" id="2_6k346"]
+
+[node name="smallfish" type="Node2D"]
+script = ExtResource("1_re5h0")
+
+[node name="smolfishSprite" type="Sprite2D" parent="."]
+scale = Vector2(1.8, 1.8)
+texture = ExtResource("2_6k346")

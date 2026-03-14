@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://cdrn7wvl1tsgw"]
+
+[ext_resource type="Script" uid="uid://cxrmcg0hafh08" path="res://scripts/pellet.gd" id="1_bonx2"]
+[ext_resource type="Texture2D" uid="uid://bm16p7iwnu767" path="res://assets/pelPic.png" id="2_imiex"]
+
+[node name="pellet" type="Node2D"]
+script = ExtResource("1_bonx2")
+
+[node name="pelletSprite" type="Sprite2D" parent="."]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_imiex")

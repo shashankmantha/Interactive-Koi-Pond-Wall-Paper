@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://cmoh6dugan86k"]
+
+[ext_resource type="Script" uid="uid://dqiuc0rldvwwo" path="res://scripts/koi.gd" id="1_383fu"]
+[ext_resource type="Texture2D" uid="uid://3cosjphxuiob" path="res://assets/wr_koi.png" id="2_383fu"]
+
+[node name="koi" type="Node2D"]
+script = ExtResource("1_383fu")
+
+[node name="koiSprite" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("2_383fu")

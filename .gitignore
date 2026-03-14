@@ -1,0 +1,19 @@
+# Godot 4+ .gitignore
+
+.import/
+.export/
+.export_presets.cfg
+.godot/
+
+# Mono
+.mono/
+data_*/
+
+# Builds
+*.exe
+*.x86_64
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
